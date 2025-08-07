@@ -16,13 +16,16 @@ html{
   filter:brightness(0) invert(1);
 }
 .header{
+  position: fixed;
+  z-index: 999;
+  width: 100vw;
    display: flex;
    background-color: blueviolet;
    justify-content: space-between;
    gap: 10px;
    align-items: center;
    padding: 15px 30px;
-   height: 100px;
+   height: 80px;
 }
 .headerc{
   background-image: url("images/anna-rosar-ZxFyVBHMK-c-unsplash.jpg");
@@ -55,7 +58,7 @@ nav:hover{
 .left-text{
     margin-left:8%;
     line-height: 1.5;
-    padding-top: 80px;
+    padding-top: 200px;
 }
 button{
    margin-top: 20px;
@@ -474,11 +477,7 @@ footer.footer {
     width: 90% !important;
     margin: 0 auto;
   }
-  .vdo {
- 
-}
-
-.vdo iframe {
+ .vdo iframe {
   position: absolute;
   bottom: -230px;
   right: 230px;
