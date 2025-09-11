@@ -459,7 +459,7 @@ footer.footer {
   text-decoration: none;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 814px) {
   .header {
     flex-direction: column;
     height: 240px;
@@ -533,7 +533,7 @@ footer.footer {
   font-size: 16px;
   border: none;
   cursor: pointer;
-  width: 100%; /* full width on mobile */
+  width: 100%; 
  
   transition: background-color 0.3s ease;
   }
